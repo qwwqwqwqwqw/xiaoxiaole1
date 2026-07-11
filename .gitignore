@@ -1,0 +1,37 @@
+# Visual Studio
+.vs/
+*.user
+*.sln.docstates
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Build results
+x64/
+Debug/
+Release/
+*.exe
+*.dll
+*.pdb
+*.ilk
+*.obj
+*.tlog
+*.log
+*.idb
+*.enc
+*.recipe
+*.txt
+*.lastbuildstate
+*.res
+*.aps
+
+# EasyX library (if local)
+# EasyX headers/libs are system-installed, not needed in repo
+
+# User data (generated at runtime)
+users.txt
+
+# Audio/asset files (large binaries - decide if you want to track them)
+# Uncomment below if you want to exclude audio
+# *.mp3
+# *.wav
